@@ -1,0 +1,9 @@
+train: train/images
+val: valid/images
+test: test/images
+
+names: 
+  0: Radius
+  1: degree
+  2: diameter
+  3: text
